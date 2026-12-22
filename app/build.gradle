@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.paultoul.dix1'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.paultoul.dix1'
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName '0.1'
+    }
+}
