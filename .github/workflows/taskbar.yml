@@ -1,5 +1,5 @@
 name: Taskbar testado
-on: workflow_dispatch
+on: 
 jobs:
   apk:
     runs-on: ubuntu-latest
