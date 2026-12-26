@@ -25,7 +25,7 @@ jobs:
           api-level: 34
           arch: x86_64
           script: |
-            adb install -g tb/app/build/outputs/apk/free/debug/app-free-debug.apk
+            adb install -g tb/app/build/outputs/apk/free/debug/*.apk
             adb logcat -c
             adb shell monkey -p com.farmerbb.taskbar.debug -c android.intent.category.LAUNCHER 1
             sleep 15
@@ -42,4 +42,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Taskbar-testado
-          path: tb/app/build/outputs/apk/free/debug/app-free-debug.apk
+          path: tb/app/build/outputs/apk/free/debug/*.apk
